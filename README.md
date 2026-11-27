@@ -65,7 +65,6 @@ Hi 👋, I'm **Muditha Kuruppu**, a passionate **Full Stack Developer** who love
 
 ### 📊 GitHub Analytics
 
-> **Note:** Replace `YOUR_GITHUB_USERNAME` in the URLs below with your actual GitHub handle to activate the live stats cards.
 
 <div align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Mudithamadu&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
